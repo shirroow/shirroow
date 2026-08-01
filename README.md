@@ -1,322 +1,170 @@
-<div align="center">
-
-
-
-# 👋 Hi, I'm Pirlo 
-
-
-
-### 💻 Discord Bot Developer • 🌐 Web Developer • 🚀 Tech Enthusiast
-
-
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Python+Developer;Discord+Bot+Developer;Learning+Full-Stack+Development;Always+Building+Something+New" />
-
-
-
-<p>
-
-<img src="https://komarev.com/ghpvc/?username=shirroow&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,100:58A6FF&text=Pirlo&fontColor=ffffff&fontSize=65&fontAlignY=38&animation=fadeIn&desc=Discord%20Bot%20Developer%20•%20Web%20Developer%20•%20UI/UX%20Designer&descAlignY=60"/>
 </p>
 
+<div align="center">
 
+# 👋 Welcome to my GitHub!
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Python+Developer;Discord+Bot+Developer;Full-Stack+Developer+in+Progress;Graphic+Designer;Always+Learning+New+Things"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=shirroow&label=Profile+Views&style=for-the-badge&color=58A6FF"/>
 
 </div>
 
-
-
 ---
 
-
-
-# 🚀 About Me
-
-
+# 💫 About Me
 
 ```yaml
+Name: Pirlo
 
-Name: Alex
-
+Role:
+  - Discord Bot Developer
+  - Web Developer
+  - Graphic Designer
 
 Languages:
-
   - Python
-
   - HTML
-
-  - CSS (Learning) 
-
+  - CSS
   - JavaScript (Learning)
 
-
-
 Currently Learning:
-
   - React
-
   - Next.js
-
   - TypeScript
-
   - Tailwind CSS
 
-
-
-Interests:
-
+Passionate About:
   - Discord Bots
-
   - Automation
-
+  - UI/UX
   - Graphic Designing
-
-
-
-  - Web Development
-
-  - UI/UX Design
-
-
-
-
+  - Modern Web Apps
 
 Goal:
-
-  Build high-quality applications and become a Full Stack Developer.
-
+  Become a Professional Full Stack Developer.
 ```
 
-
-
 ---
 
-
-
-# 🛠 Tech Stack
-
-
-
-### Languages
-
-
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=python,html,css,js" />
-
-</p>
-
-
-
-### Frameworks & Libraries
-
-
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs" />
-
-</p>
-
-
-
-### Databases
-
-
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=sqlite,mysql,mongodb" />
-
-</p>
-
-
-
-### Tools
-
-
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,discord" />
-
-</p>
-
-
-
----
-
-
-
-# 📊 GitHub Stats
-
-
+# 🚀 Tech Stack
 
 <p align="center">
 
-
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
-
-
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
-
-
+<img src="https://skillicons.dev/icons?i=python,html,css,js,react,nextjs,tailwind,nodejs,mongodb,mysql,sqlite,git,github,vscode,figma,discord&perline=8"/>
 
 </p>
 
-
-
 ---
 
+# 📊 GitHub Statistics
 
+<p align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shirroow&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shirroow&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
+
+---
 
 # 🔥 GitHub Streak
 
-
-
 <p align="center">
 
-
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true"/>
-
-
+<img src="https://streak-stats.demolab.com?user=shirroow&theme=github-dark-blue&hide_border=true"/>
 
 </p>
 
-
-
 ---
-
-
 
 # 📈 Contribution Graph
 
-
-
 <p align="center">
 
-
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
-
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shirroow&theme=tokyo-night&hide_border=true"/>
 
 </p>
 
-
-
 ---
-
-
 
 # 🏆 GitHub Trophies
 
+<p align="center">
 
+<img src="https://github-profile-trophy.vercel.app/?username=shirroow&theme=algolia&margin-w=15&margin-h=15&no-frame=true"/>
+
+</p>
+
+---
+
+# 📌 Featured Projects
 
 <p align="center">
 
+<a href="https://github.com/shirroow/YOUR_REPOSITORY_1">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=shirroow&repo=YOUR_REPOSITORY_1&theme=github_dark&hide_border=true"/>
+</a>
 
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&row=2&column=4"/>
-
-
+<a href="https://github.com/shirroow/YOUR_REPOSITORY_2">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=shirroow&repo=YOUR_REPOSITORY_2&theme=github_dark&hide_border=true"/>
+</a>
 
 </p>
 
+---
 
+# 🌱 Currently Learning
+
+- ⚛️ React
+- ▲ Next.js
+- 📘 TypeScript
+- 🎨 Tailwind CSS
+- 🌐 REST APIs
+- 🗄 Database Design
+- 🚀 Modern Full Stack Development
 
 ---
 
+# 🎯 Current Goals
 
-
-# 🚀 Current Projects
-
-
-
-- 🤖 Advanced Discord Bots
-
-- 🌐 Modern Web Applications
-
-- 🎨 UI/UX Experiments
-
-- ⚡ Automation Tools
-
-
+- Build Professional Discord Bots
+- Create Modern Web Applications
+- Improve UI/UX Design Skills
+- Learn Backend Development
+- Contribute to Open Source
 
 ---
 
+# 🌐 Connect With Me
 
+<p align="center">
 
-# 📚 Currently Learning
-
-
-
-- Next.js
-
-- TypeScript
-
-- Tailwind CSS
-
-- REST APIs
-
-- Database Design
-
-
-
----
-
-
-
-# 🌎 Connect With Me
-
-
-
-<p>
-
-
-
-<a href="https://github.com/YOUR_USERNAME">
-
+<a href="https://github.com/shirroow">
 <img src="https://skillicons.dev/icons?i=github"/>
-
 </a>
 
-
-
-<a href="https://discord.com/users/1525154140290940968"> 
-
+<a href="https://discord.com/users/1525154140290940968">
 <img src="https://skillicons.dev/icons?i=discord"/>
-
 </a>
-
-
 
 </p>
 
-
-
 ---
-
-
 
 <div align="center">
 
+### 💙 Thanks for visiting my profile!
 
+> **"Code. Create. Learn. Repeat."**
 
-### 💙 Thanks for visiting!
-
-
-
-*"Code. Learn. Improve. Repeat."*
-
-
-
-⭐ Feel free to explore my repositories and leave a star if you like my work!
-
-
+⭐ If you enjoy my work, consider starring my repositories!
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:58A6FF,100:0D1117"/>
