@@ -1,14 +1,14 @@
 <div align="center">
 
-# 👋 Hi, I'm Pirlo
+# Hey, I'm Pirlo 👋
 
 ### 💻 Frontend Developer • 🤖 Discord Bot Developer • 🎨 Graphic Designer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=⚡+Vibecoder;💻+Frontend+Developer;🤖+Discord+Bot+Developer;🎨+Graphic+Designer;🚀+2%2B+Years+of+Learning+%26+Building;🌱+Learning+Next.js;✨+Building+Modern+Projects"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=⚡+Vibecoder;💻+Frontend+Developer;🤖+Discord+Bot+Developer;🎨+Graphic+Designer;🚧+Building+Waqt;🚀+2%2B+Years+of+Learning+%26+Building;🌱+Learning+Next.js"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=shirroow&label=Profile+Views&style=for-the-badge&color=3B82F6"/>
+<img src="https://komarev.com/ghpvc/?username=shirroow&style=for-the-badge&label=Profile+Views&color=3B82F6"/>
 
 </div>
 
@@ -16,17 +16,14 @@
 
 # 🚀 About Me
 
-👋 Hey! I'm **Pirlo**, a passionate **Frontend Developer**, **Discord Bot Developer**, and **Graphic Designer**.
+Hi! I'm **Pirlo**, a passionate **Frontend Developer**, **Discord Bot Developer**, and **Graphic Designer**.
 
-I enjoy building modern websites, Discord applications, automation tools, and creative digital designs. I love learning by creating real projects and continuously improving my skills.
-
-⚡ **Vibecoder**
-
-💼 **2+ Years of Learning & Building**
-
-🚧 **Current Project:** **Waqt** — Desktop Prayer App *(Currently in Development)*
-
-🎯 **Goal:** Become a skilled **Web Developer** and **Graphic Designer** by creating high-quality and user-friendly applications.
+- ⚡ **Vibecoder**
+- 💼 **2+ Years of Learning & Building**
+- 🚧 Currently developing **Waqt** — A Modern Desktop Prayer App
+- 🌱 Currently learning **Next.js**
+- 💻 I enjoy building websites, Discord applications, automation tools, and creative digital designs.
+- 🎯 My goal is to become a skilled **Web Developer** and **Graphic Designer** by building high-quality, user-focused applications.
 
 ---
 
@@ -34,47 +31,47 @@ I enjoy building modern websites, Discord applications, automation tools, and cr
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,nextjs,python,git,github,vscode,discord"/>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,nextjs,python,vscode,git,github,discord"/>
 
 </p>
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shirroow&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shirroow&show_icons=true&theme=github_dark_dimmed&hide_border=true&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shirroow&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shirroow&layout=compact&theme=github_dark_dimmed&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=shirroow&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shirroow&theme=tokyo-night&hide_border=true"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=shirroow&theme=github-dark-blue&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🚀 Featured Project
+# 📈 Contribution Activity
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shirroow&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# ⭐ Featured Project
 
 <p align="center">
 
 <a href="https://github.com/shirroow/Waqt">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shirroow&repo=Waqt&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=shirroow&repo=Waqt&theme=github_dark_dimmed&hide_border=true"/>
 
 </a>
 
@@ -85,9 +82,9 @@ I enjoy building modern websites, Discord applications, automation tools, and cr
 # 🌱 Currently Learning
 
 - ▲ Next.js
-- 💻 Modern Frontend Development
 - ⚡ Advanced JavaScript
-- 🎨 Better UI Design Principles
+- 🎨 Modern Frontend Development
+- 💻 Better Web Design Practices
 
 ---
 
@@ -95,8 +92,9 @@ I enjoy building modern websites, Discord applications, automation tools, and cr
 
 - 🌐 Responsive Websites
 - 🤖 Discord Bots
-- 🎨 Graphics, Banners & Thumbnails
-- ⚡ Automation Tools
+- 🎨 Graphic Designs
+- 🖼️ Banners & Thumbnails
+- ⚡ Automation Projects
 - 🖥️ Desktop Applications
 
 ---
@@ -106,13 +104,13 @@ I enjoy building modern websites, Discord applications, automation tools, and cr
 <p align="center">
 
 <a href="https://github.com/shirroow">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://img.shields.io/badge/GitHub-shirroow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-&nbsp;&nbsp;&nbsp;
+&nbsp;
 
 <a href="https://discord.com/users/1525154140290940968">
-<img src="https://skillicons.dev/icons?i=discord"/>
+<img src="https://img.shields.io/badge/Discord-Pirlo-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
 </p>
@@ -121,12 +119,10 @@ I enjoy building modern websites, Discord applications, automation tools, and cr
 
 <div align="center">
 
-## ⚡ "Code • Design • Create • Repeat"
+## ⚡ Code • Design • Create • Repeat
 
-*"Every project is another step toward becoming a better developer."*
+*"Building one project at a time."*
 
 ⭐ Thanks for visiting my profile!
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:3B82F6,100:0D1117"/>
