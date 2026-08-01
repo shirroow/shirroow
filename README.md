@@ -38,7 +38,6 @@
 
 Name: Alex
 
-Location: Sri Lanka 🇱🇰
 
 Languages:
 
