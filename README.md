@@ -16,7 +16,7 @@
 
 # 🚀 About Me
 
-Hi! I'm **Pirlo**, a passionate **Frontend Developer**, **Discord Bot Developer**, and **Graphic Designer**.
+Hi! I'm **Pirlo**, an **Frontend Developer**, **Discord Bot Developer**, and **Graphic Designer**.
 
 - ⚡ **Vibecoder**
 - 💼 **2+ Years of Learning & Building**
