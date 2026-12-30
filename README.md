@@ -1,49 +1,51 @@
 <div align="center">
 
-# Hey, I'm Pirlo 👋
+<a href="https://pirlo.is-a.dev/"><img src="./assets/identity.gif" width="100%" alt="Pirlo / Shiro • Frontend developer, Discord bot developer and graphic designer"></a>
 
-**Frontend developer · Discord bot developer · Graphic designer**
-
-[**Visit my portfolio ↗**](https://pirlo.is-a.dev/) &nbsp; / &nbsp; [Waqt](https://github.com/shirroow/Waqt) &nbsp; / &nbsp; [Discord](https://discord.com/users/1525154140290940968)
+<a href="https://pirlo.is-a.dev/"><img src="./assets/portfolio.gif" width="28%" alt="Portfolio"></a>
+<a href="https://github.com/shirroow?tab=repositories"><img src="./assets/github.gif" width="28%" alt="GitHub repositories"></a>
+<a href="https://discord.com/users/1525154140290940968"><img src="./assets/discord.gif" width="28%" alt="Discord"></a>
 
 </div>
 
----
+## <img src="./assets/terminal.gif" width="28" alt=""> Hey, I'm Pirlo
 
-## About me
+I build websites and Discord bots, and I draw pixel art. I’ve spent **2+ years** learning by making things I use. My favorite design challenge so far has been fitting a working retro desktop onto a phone screen.
 
-I've spent the last **2+ years** learning to code and design by building things I use. I like retro interfaces, especially the challenge of making a screen feel like an old computer while keeping it easy to use on a phone.
+Right now I'm building **Waqt** and learning **Next.js** alongside advanced JavaScript.
 
-I'm currently building **Waqt** and learning **Next.js**. I'm also working on advanced JavaScript and getting better at responsive layouts.
+<a href="https://github.com/shirroow/Waqt"><img src="./assets/waqt.gif" width="100%" alt="Waqt • A desktop prayer time app for Windows"></a>
 
-## Featured project
+I wanted to check the next prayer time without leaving my desktop. Waqt shows the daily schedule in a black-and-white interface. Change the location to see prayer times for another city.
 
-### ☾ [Waqt](https://github.com/shirroow/Waqt) · Desktop prayer times
+**[Explore Waqt ↗](https://github.com/shirroow/Waqt)**
 
-I wanted a way to check daily prayer times without leaving my desktop. Waqt puts the schedule in a black-and-white interface and lets you change the location to see local timings.
+## <img src="./assets/bot.gif" width="28" alt=""> Selected work
 
-[View the source](https://github.com/shirroow/Waqt) · [Read the project notes](https://github.com/shirroow/Waqt#readme)
-
-## More of my work
-
-| Project | What I built |
+| Project | What you can do |
 | :--- | :--- |
-| [Personal portfolio](https://pirlo.is-a.dev/) | A retro desktop with a startup sequence and a terminal you can explore. Try `ls projects`. |
-| 5+ Discord bots | Tools for claiming support tickets, collecting feedback and automating moderation. |
-| Graphic design | Pixel art, community banners and thumbnails designed to stay readable at small sizes. |
+| **[Retro portfolio](https://pirlo.is-a.dev/)** | Boot up a miniature desktop. Open the terminal and type `ls projects`. |
+| **5+ Discord bots** | Claim support tickets, collect feedback and automate moderation. |
+| **Graphic design** | Browse my visual style through the pixel icons, custom lettering and animated scenes on this page. |
 
-## My toolkit
+## <img src="./assets/pixel.gif" width="28" alt=""> Toolkit
 
-**Web** &nbsp; `HTML` `CSS` `JavaScript` `Next.js (learning)`  
+**Frontend** &nbsp; `HTML` `CSS` `JavaScript` `Next.js (learning)`  
 **Automation** &nbsp; `Python` `JavaScript`  
-**Tools** &nbsp; `VS Code` `Git` `GitHub` `Discord`
+**Workspace** &nbsp; `VS Code` `Git` `GitHub` `Discord`
 
-## GitHub activity
-
-[Public repositories](https://github.com/shirroow?tab=repositories) · [Contributions](https://github.com/shirroow#js-contribution-activity) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Ashirroow)
+[Public repositories](https://github.com/shirroow?tab=repositories) · [Contribution history](https://github.com/shirroow#js-contribution-activity) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Ashirroow)
 
 ---
 
-**I respect coders** who take the time to explain a tricky bug, review someone else's code, or write the documentation they wish they'd had. That's how I've learned some of my best lessons.
+<div align="center">
 
-[Explore open-source projects on GitHub ↗](https://github.com/explore)
+<img src="./assets/heart.gif" width="32" alt="Pixel heart">
+
+**I respect coders who make learning easier for others.**
+
+Sometimes a few lines explaining why a fix works teach me more than the fix itself.
+
+[Explore open source ↗](https://github.com/explore)
+
+</div>
