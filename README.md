@@ -2,127 +2,48 @@
 
 # Hey, I'm Pirlo 👋
 
-### 💻 Frontend Developer • 🤖 Discord Bot Developer • 🎨 Graphic Designer
+**Frontend developer · Discord bot developer · Graphic designer**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=⚡+Vibecoder;💻+Frontend+Developer;🤖+Discord+Bot+Developer;🎨+Graphic+Designer;🚧+Building+Waqt;🚀+2%2B+Years+of+Learning+%26+Building;🌱+Learning+Next.js"/>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=shirroow&style=for-the-badge&label=Profile+Views&color=3B82F6"/>
+[**Visit my portfolio ↗**](https://pirlo.is-a.dev/) &nbsp; / &nbsp; [Waqt](https://github.com/shirroow/Waqt) &nbsp; / &nbsp; [Discord](https://discord.com/users/1525154140290940968)
 
 </div>
 
 ---
 
-# 🚀 About Me
+## About me
 
-Hi! I'm **Pirlo**, an **Frontend Developer**, **Discord Bot Developer**, and **Graphic Designer**.
+I've spent the last **2+ years** learning to code and design by building things I use. I like retro interfaces, especially the challenge of making a screen feel like an old computer while keeping it easy to use on a phone.
 
-- ⚡ **Vibecoder**
-- 💼 **2+ Years of Learning & Building**
-- 🚧 Currently developing **Waqt** — A Modern Desktop Prayer App
-- 🌱 Currently learning **Next.js**
-- 💻 I enjoy building websites, Discord applications, automation tools, and creative digital designs.
-- 🎯 My goal is to become a skilled **Web Developer** and **Graphic Designer** by building high-quality, user-focused applications.
+I'm currently building **Waqt** and learning **Next.js**. I'm also working on advanced JavaScript and getting better at responsive layouts.
 
----
+## Featured project
 
-# 💻 Tech Stack
+### ☾ [Waqt](https://github.com/shirroow/Waqt) · Desktop prayer times
 
-<p align="center">
+I wanted a way to check daily prayer times without leaving my desktop. Waqt puts the schedule in a black-and-white interface and lets you change the location to see local timings.
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,nextjs,python,vscode,git,github,discord"/>
+[View the source](https://github.com/shirroow/Waqt) · [Read the project notes](https://github.com/shirroow/Waqt#readme)
 
-</p>
+## More of my work
 
----
+| Project | What I built |
+| :--- | :--- |
+| [Personal portfolio](https://pirlo.is-a.dev/) | A retro desktop with a startup sequence and a terminal you can explore. Try `ls projects`. |
+| 5+ Discord bots | Tools for claiming support tickets, collecting feedback and automating moderation. |
+| Graphic design | Pixel art, community banners and thumbnails designed to stay readable at small sizes. |
 
-# 📊 GitHub Analytics
+## My toolkit
 
-<p align="center">
+**Web** &nbsp; `HTML` `CSS` `JavaScript` `Next.js (learning)`  
+**Automation** &nbsp; `Python` `JavaScript`  
+**Tools** &nbsp; `VS Code` `Git` `GitHub` `Discord`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shirroow&show_icons=true&theme=github_dark_dimmed&hide_border=true&rank_icon=github"/>
+## GitHub activity
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shirroow&layout=compact&theme=github_dark_dimmed&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="100%" src="https://streak-stats.demolab.com?user=shirroow&theme=github-dark-blue&hide_border=true"/>
-
-</p>
+[Public repositories](https://github.com/shirroow?tab=repositories) · [Contributions](https://github.com/shirroow#js-contribution-activity) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Ashirroow)
 
 ---
 
-# 📈 Contribution Activity
+**I respect coders** who take the time to explain a tricky bug, review someone else's code, or write the documentation they wish they'd had. That's how I've learned some of my best lessons.
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shirroow&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# ⭐ Featured Project
-
-<p align="center">
-
-<a href="https://github.com/shirroow/Waqt">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shirroow&repo=Waqt&theme=github_dark_dimmed&hide_border=true"/>
-
-</a>
-
-</p>
-
----
-
-# 🌱 Currently Learning
-
-- ▲ Next.js
-- ⚡ Advanced JavaScript
-- 🎨 Modern Frontend Development
-- 💻 Better Web Design Practices
-
----
-
-# 🎯 What I Build
-
-- 🌐 Responsive Websites
-- 🤖 Discord Bots
-- 🎨 Graphic Designs
-- 🖼️ Banners & Thumbnails
-- ⚡ Automation Projects
-- 🖥️ Desktop Applications
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/shirroow">
-<img src="https://img.shields.io/badge/GitHub-shirroow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-&nbsp;
-
-<a href="https://discord.com/users/1525154140290940968">
-<img src="https://img.shields.io/badge/Discord-Pirlo-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-## ⚡ Code • Design • Create • Repeat
-
-*"Building one project at a time."*
-
-⭐ Thanks for visiting my profile!
-
-</div>
+[Explore open-source projects on GitHub ↗](https://github.com/explore)
